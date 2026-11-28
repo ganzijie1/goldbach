@@ -239,14 +239,15 @@ compile and are accepted by Lean's kernel and independent kernels, with only
 the standard axioms `propext`, `Classical.choice`, and `Quot.sound`. Accepting
 that audit removes GRH from the list of conjectural inputs to this route.
 
-The newest visible confirmed Our Proof result inspected here is a Lean-checked
-fixed proposition about reciprocal-class Fourier identities, Parseval,
-Kloosterman spikes, CRT decomposition, and an energy bound. Its receipt says
-that the fixed proposition was checked; it does not state the uniform
-primitive-character `2/2` ratios asymptotic (2.1). The other currently visible
-recent items are likewise components of a Fourier/Kloosterman program. They
-may inform an eventual off-diagonal estimate, but they cannot presently be
-substituted for `RC_D(omega_D)`.
+The visible confirmed Our Proof reciprocal result inspected here is a
+Lean-checked fixed proposition about reciprocal-class Fourier identities,
+Parseval, Kloosterman spikes, CRT decomposition, and an energy bound.  Its
+exact theorem assumes a normalized Weil bound and a complete four-point
+correlation bound `<=F sqrt(p)`.  The proved conclusion is insensitive to
+replacing Mobius signs by arbitrary unit phases and sums source differences
+after pointwise absolute values.  It therefore supplies a local conditional
+interface, not the uniform primitive-character `2/2` ratios asymptotic (2.1).
+See `our-proof-reciprocal-interface-audit.md` for the theorem-signature audit.
 
 Therefore the shortest honest status statement is:
 

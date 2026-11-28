@@ -5,6 +5,14 @@
 `prime-modulus-additive-kernel.md` proves the exact prime-modulus Fourier identity,
 rules out a circular continuation argument, and states the restricted-angle target.
 
+`our-proof-reciprocal-interface-audit.md` reads the theorem signatures of the
+public Our Proof reciprocal/Kloosterman Lean submissions rather than inferring
+strength from their titles.  The checked modules prove CRT, Parseval, spike and
+completion transfers conditional on complete square-root correlation inputs.
+Their final bounds retain coefficient magnitudes and source cardinalities but
+not Mobius signs, so they are reusable local interfaces and do not supply the
+missing `H q^omega` gain in the fixed-conductor `2/2` Ratios remainder.
+
 `grh-ratios-goldbach-route.md` records the independent route requested after
 dropping the Li--Liu spectral hypotheses. Dirichlet GRH alone leaves an
 `X^(1/2+epsilon)` exceptional set, but GRH plus the Gou--Wang--Xu
