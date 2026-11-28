@@ -1,5 +1,21 @@
 # Goldbach Tensor-Spectrum Research Package
 
+`grh-ratios-goldbach-route.md` records the independent route requested after
+dropping the Li--Liu spectral hypotheses. Dirichlet GRH alone leaves an
+`X^(1/2+epsilon)` exceptional set, but GRH plus the Gou--Wang--Xu
+primitive-character `2/2` Ratios hypothesis `RC_D(omega)` gives the
+pointwise Hardy--Littlewood formula with error `N^(1-omega+epsilon)` for
+every even target. Any fixed `omega>0` therefore proves binary Goldbach for
+all sufficiently large even integers. The note ranks multiple Dirichlet
+series with conductor localization as the main proof program, with
+function-field cohomology, reciprocity/large-sieve analysis and random
+matrix theory supplying complementary structure, and states the remaining
+effective finite-range requirement without treating the conditional input
+as proved. It also cross-checks the public Our Proof milestones: accepting
+the 2026 Lean/kernel audits discharges the Dirichlet-GRH premise, but the
+site's currently visible Fourier/Kloosterman lemmas do not establish
+`RC_D(omega)`.
+
 `reciprocal-hypersurface-ghz-network.md` gives the exact six-axis Fourier
 support of the local Kloosterman tensor. Coordinate inversion turns it into
 the nonzero-coordinate zero-sum tensor, whose full extension is locally
