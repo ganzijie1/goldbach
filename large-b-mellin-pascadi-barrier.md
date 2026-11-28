@@ -136,7 +136,19 @@ checking, and in any case concerns exact inversion/residue transfer rather
 than the large-`B` operator norm.  No community-site item is used here as a
 replacement for Pascadi's analytic theorem.
 
-## 6. Sources and scope
+## 6. Preliminary-lemma bypass
+
+The no-go above concerns the composition of absolute Mellin separation with
+Pascadi's automorphic Theorem 4.7. It does not apply to the preliminary
+GL(1) large sieve in Pascadi's Lemma 3.1. For the grouped product register,
+that lemma gives relative exponent `-min(x-1/2,y)` on the unit block.
+The exact split `d=(n,vartheta)` gives
+`-min(x-1/2,y/2)` after summing divisor layers. Thus the local
+nonzero-frequency product block bypasses the large-`B` spectral
+composition altogether; see
+`unbalanced-product-register-gl1-large-sieve.md`.
+
+## 7. Sources and scope
 
 - A. Pascadi, *Sums of Kloosterman fractions and applications*,
   arXiv:2611.34917v1, Theorem 4.7 and its proof:

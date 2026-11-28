@@ -69,9 +69,9 @@ no unproved identification with a standard Hecke second moment is assumed.
 
 ## 2a. A smaller coefficient-sensitive target
 
-There is a second way to spend the same `7/768` deficit without changing
-either Kim--Sarnak or the large-prime exponent.  Replace the `A`-power in
-the mixed branch by
+There is an algebraic second way to spend the same `7/768` deficit without
+changing either Kim--Sarnak or the displayed large-prime exponent.  Replace
+the `A`-power in the mixed branch by
 
 `K4(kappa)=|vartheta|^(1/8) A^(9/8-kappa)`
 `          M^(3/8+3theta) N^(9/8-2theta)`.                `(PES10)`
@@ -91,8 +91,9 @@ using a second large sieve could pursue an `A`-aspect gain as large as
 `A^(1/2)`.  The available formal budget is therefore much larger than
 `(PES-T3)`.  The footnote is a proposed refinement, not a proved estimate.
 
-The technical coupling can be read directly from the completed spectral
-block.  The four variables occur through
+This is not an independent way around the growing prime.  The technical
+coupling can be read directly from the completed spectral block.  The four
+variables occur through
 
 `g1 g2 Delta1 = delta l1' l2'(a1 l1-a2 l2)`
 `              -delta' l1 l2(a1' l1'-a2' l2')`,          `(PES11)`
@@ -105,8 +106,11 @@ A second large sieve cannot first forget `(PES12)`: doing so separates the
 `Delta1`-sequence from the `h`-spectrum but loses the sparsity in `z` and
 the six-factor level average.  The product representation `(PES7)` is useful
 precisely because it offers an extra rectangular second moment before that
-separation.  Proving an `A^(7/128+delta)` gain while preserving `(PES12)` is
-the most economical current target.
+separation.  Moreover, the fixed Kuznetsov argument remains
+`k=d0|vartheta Delta1|`, so the second large sieve must also preserve the
+large-prime sparse support.  Proving an `A^(7/128+delta)` gain while
+preserving both `(PES12)` and this support is a valid conditional target,
+not a prime-free alternative.
 
 ## 3. Why the obvious Hecke extraction does not prove the target
 
@@ -171,11 +175,15 @@ or avoid the `L=1` endpoint using additional product structure.
 
 ## 5. Most focused next theorem
 
-The source-guided first target is to keep the four `a`-variables and the
+For parameter regions not already covered by the preliminary GL(1) large
+sieve, a source-guided target is to keep the four `a`-variables and the
 `z Delta1=Delta2` incidence inside a second spectral large sieve, using
 `nu_a`'s rectangular product origin, and gain `A^(7/128+delta)` in `K4`.
 This asks for much less than the `A^(1/2)` potential budget identified in
-Pascadi's footnote, but it requires a new incidence-preserving large sieve.
+Pascadi's footnote, but it requires a new incidence- and large-prime-support
+preserving large sieve.  On the product-register top block, however,
+`unbalanced-product-register-gl1-large-sieve.md` now bypasses this
+spectral target entirely.
 
 The alternative large-prime input is a sparse Hecke-weighted version
 of Pascadi's level-dependent exceptional large sieve which simultaneously:

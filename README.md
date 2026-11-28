@@ -3762,8 +3762,22 @@ the product-fiber norm, both exponent identities and every cone crossing.
 Zero modes, composite layers, linked global assembly and the still more
 unbalanced cone remain open.
 
+`unbalanced-product-register-gl1-large-sieve.md` observes that the same
+grouped block is already controlled before Pascadi's automorphic machinery.
+Lemma 3.1 with `C=1` gives the relative amplitude exponent
+`E_GL1=-min(x-1/2,y)` for `M=q^x,N=q^y,A=q^(2x-1)`.  Splitting exactly
+by `d=(v,vartheta)` removes the unit condition and gives the uniform
+relative exponent `-min(x-1/2,y/2)` after the divisor sum.  Hence every
+fixed ray with `x>1/2`, `y>0` has a power saving.  On
+`y=1/2,x=1/2+gamma` the unit block saves `q^(-gamma+epsilon)` and the
+full multiplier-gcd descent saves `q^(-min(gamma,1/4)+epsilon)`, so the
+local nonzero-frequency frontier no longer stops at `gamma=1/12`.  No
+large-multiplier Mellin cost occurs.  The verifier checks both exact
+exponents, product-fiber norm and the prime-unit cutoff.  Primitive-conductor
+assembly, other gcd layers, zero modes and the full Ratios formula remain open.
+
 `large-b-mellin-pascadi-barrier.md` tests whether exact phase retention plus
-Pascadi's spectral theorem can continue beyond that `1/12` endpoint.  For
+Pascadi's spectral theorem can continue beyond the historical `1/12` endpoint.  For
 the product register the phase parameter is exactly
 `B=|vartheta|A/(MN)=q^gamma`.  Ordinary Mellin separation has sharp
 one-dimensional stationary-phase cost `B^(1/2)` in amplitude.  After this
@@ -3776,6 +3790,11 @@ both rational thresholds.  The supplied Our Proof site was also audited:
 its 35% is an editorial milestone score, while its accepted finite
 reciprocal-Fourier formalization does not supply the missing large-`B`
 analytic estimate.
+This remains a correct no-go for that spectral composition, but the
+preliminary GL(1) estimate above now bypasses the composition on the local
+nonzero-frequency product-register block, including its multiplier-gcd
+descent.
+
 
 `pascadi-large-prime-exceptional-spectrum-threshold.md` isolates the unique
 exceptional-spectrum obstruction inside that composition.  On the natural
@@ -3789,9 +3808,12 @@ and merely extending Pascadi's auxiliary `L^6` range do not supply this
 gain.  The remaining target is a large-prime Hecke-weighted exceptional
 large sieve that retains the rectangular product coefficient.  The exact
 threshold and all sixteen theorem branches are machine-checked.
-The source-guided alternative is smaller still: retain the four coefficient
-variables through a second large sieve and save only `A^(7/128+delta)` in
-the blocking branch; Pascadi's proof notes a potential `A^(1/2)` budget.
+The source-guided algebraic alternative is smaller still: retain the four
+coefficient variables through a second large sieve and save only
+`A^(7/128+delta)` in the blocking branch; Pascadi's proof notes a potential
+`A^(1/2)` budget.  It is not independent of the growing prime, because the
+fixed spectral argument is still `d0|vartheta Delta1|`; both that sparse
+support and the `(Delta1,Delta2,z)` incidence must be preserved.
 
 `large-numerator-fixed-factor-source-audit.md` checks whether the 2026
 Wright I fixed-denominator-factor theorem, Wright II subdyadic theorem, or
