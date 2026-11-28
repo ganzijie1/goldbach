@@ -4840,3 +4840,26 @@ multiplicative-dilation correlation.  FKMS's additive-shift
 multicorrelation proposition has a different variable geometry.  The
 139-check verifier certifies the reduction and diagnostics, not `(OFC5)`,
 `(OCF6)` or `(K26)`.
+
+`kloosterman-fivefold-reciprocal-sum-normal-form.md` exactly diagonalizes
+the raw one--five rows on the full five-dimensional field.  Their Fourier
+transform is zero off the dense torus and equals
+`q^(-1)+1_(S!=0)e_q(-h/S)` for `S=sum_j xi_j^(-1)`; the reciprocal-sum
+fibres and the complete row Gram matrix are explicit.  This identifies the
+correct sufficient estimate `(PRF5)`: equidistribution on the interval box
+after puncturing the ten pairwise collision hyperplanes.  The puncture
+cannot be omitted because the raw box is Wick-dominated.  The remaining
+collision columns are already bounded by Deligne and Frobenius, giving
+`(PRF5)=>(OCF6)=>(K26)`.  The 35,121-check verifier certifies the exact
+normal form and constants, not the open punctured large-sieve estimate.
+
+`punctured-fivefold-cumulant-kernel.md` rewrites that open estimate exactly.
+The punctured row Gram is `A^*D_5A`, where `D_5` is the ordered-distinct
+fifth product kernel, equivalently the Gram kernel of the square-free
+degree-five Veronese map.  Newton/Mobius inversion expresses `D_5` as seven
+alternating power-sum channels.  Direct diagnostics show that every channel
+is far above target while the combined kernel is smaller by three to four
+orders of magnitude.  Thus triangle inequality before collision subtraction
+cannot prove the estimate; the required theorem is the connected/cumulant
+large sieve `(PCE5)=(PRF5)`.  The 116-check verifier certifies the identities
+and cancellation diagnostics, not the uniform estimate.

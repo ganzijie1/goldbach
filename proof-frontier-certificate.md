@@ -5524,3 +5524,39 @@ compatible with the finite diagnostics but remains unproved.  The FKMS
 additive-shift multicorrelation theorem does not apply to the resulting
 multiplicative-dilation family.  See
 `connected-sixfold-one-five-flattening.md`.
+
+The five-variable part now has an exact additive-Fourier normal form.  On
+the dense frequency torus,
+
+`hat(Gamma_h)(xi)=q^(-1)+1_(S!=0)e_q(-h/S)`,
+`S=sum_(j=1)^5 xi_j^(-1)`.
+
+The reciprocal-sum fibre sizes and the complete row Gram matrix are
+explicit, so the full rows are asymptotically orthogonal.  The short-box
+target must nevertheless be punctured along the ten pairwise collision
+hyperplanes: the unpunctured box contains the larger Wick coordinates and
+is false at the desired scale.  The correctly stated local-energy estimate
+`(PRF5)` implies `(OCF6)` because the complementary connected collision
+columns have Frobenius norm `O(H^(5/2)q^(-5/2+epsilon))`.  This gives the
+one-way frontier
+
+`(PRF5)=>(OCF6)=>(K26)=>(TIF6)`.
+
+The exact normal form is proved and computationally checked; `(PRF5)` is
+not.  See `kloosterman-fivefold-reciprocal-sum-normal-form.md`.
+
+The punctured row Gram also has the exact positive form
+
+`B_IB_I^*=A^*D_5A`,
+
+where `D_5` is the Gram kernel of the square-free degree-five Veronese map.
+Newton inversion writes it as
+
+`p_1^5-10p_1^3p_2+15p_1p_2^2+20p_1^2p_3`
+`-20p_2p_3-30p_1p_4+24p_5`.
+
+Finite diagnostics show cancellation of three to four orders of magnitude
+between these seven terms.  Hence a termwise trace-function proof followed
+by triangle inequality is not viable.  The exact equivalent target
+`(PCE5)=(PRF5)` must be treated as a connected/cumulant kernel; see
+`punctured-fivefold-cumulant-kernel.md`.

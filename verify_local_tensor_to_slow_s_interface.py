@@ -56,6 +56,7 @@ local_edges = {
     "KJ-RLS": {"DTE4"},
     "DTE4": {"TSF6"},
     "TSF6": {"TIF6"},
+    "PRF5": {"OCF6"},
     "OCF6": {"K26"},
     "K26": {"TIF6"},
     "TIF6": {"LCG-A-balanced"},
@@ -86,6 +87,10 @@ check(reachable("K26", "TIF6", local_edges),
       "the rank-one K26 branch must reach TIF6")
 check(reachable("OCF6", "TIF6", local_edges),
       "the one--five flattening branch must reach TIF6 through K26")
+check(reachable("PRF5", "TIF6", local_edges),
+      "the punctured reciprocal-fibre branch must reach TIF6")
+check(not reachable("OCF6", "PRF5", local_edges),
+      "PRF5 is sufficient for OCF6 and must not be declared equivalent")
 check(not reachable("K26", "OCF6", local_edges),
       "the one--five sufficient condition must not be declared equivalent to K26")
 check(not reachable("TIF6", "K26", local_edges),

@@ -17,15 +17,17 @@ where `(K26)` is the sharp short-interval Kloosterman
 reduction; `(K26)` is the previously defined `(KSR6)/(WSK6)` statement and
 remains unproved.
 
-A new rectangular sufficient condition sits immediately above this branch:
+A new rectangular sufficient chain sits immediately above this branch:
 
-`(OCF6) => (K26) => (TIF6)`.                          `(LSI1c)`
+`(PRF5) => (OCF6) => (K26) => (TIF6)`.               `(LSI1c)`
 
 Here `(OCF6)` bounds the connected sixth-moment tensor after a one-leg
 against five-leg flattening.  It would follow from the row-correlation
 estimate `(OFC5)`, which asks for one factor `H` of cancellation in five
-short variables.  Neither statement is proved, and neither removes any of
-the global gates below.
+short variables.  Independently, `(PRF5)` is the punctured short-box
+restriction estimate obtained from the exact fivefold reciprocal-sum
+Fourier normal form.  None of these statements is proved, and none removes
+any of the global gates below.
 
 At the balanced prime-field scale, `(TIF6)` also supplies the numerical
 strength requested by the local constrained-Kloosterman estimate
@@ -119,7 +121,15 @@ six-linear injective norm and hence for `(K26)`.  Its matrix has dimensions
 `H^(5/2)q^(-5/2)` is exactly `q^-2` at `H=q^(1/5)`.  This condition is not
 known to follow from the three--three fourth-Schatten route, and no reverse
 arrow from `(K26)` is asserted.  See
-`connected-sixfold-one-five-flattening.md`.
+`connected-sixfold-one-five-flattening.md`.  The exact factorization through
+`sum_j xi_j^(-1)` supplies the additional one-way implication
+`(PRF5)=>(OCF6)`; pairwise-colliding five-label columns are handled at the
+target Frobenius scale.  See
+`kloosterman-fivefold-reciprocal-sum-normal-form.md`.  Squaring `(PRF5)`
+and expanding its row Gram gives the equivalent positive cumulant-kernel
+form `(PCE5): ||A^*D_5A||<<H^5q^(-5+epsilon)`.  The full partition-Mobius
+combination in `D_5` must be retained; see
+`punctured-fivefold-cumulant-kernel.md`.
 
 ## 4. Missing global gates
 

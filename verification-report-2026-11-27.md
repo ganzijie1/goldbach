@@ -6,6 +6,46 @@ This report supersedes the executable-count summary in
 `verification-report-2026-11-26.md`.  The earlier report remains a historical
 record.
 
+## 28 November continuation: punctured cumulant kernel
+
+The new verifier passes 116 checks.  It certifies the ordered-distinct
+fifth-product identity, its seven-term Newton/Mobius expansion, the positive
+square-free Veronese Gram factorization and the exact punctured row-Gram
+formula.  It also reproduces diagnostics in which the full kernel is
+`10^3--10^4` smaller than the sum of the seven channel norms.
+
+This proves `(PCE5)=(PRF5)` as an exact reformulation and rules out termwise
+triangle inequality as a proof strategy.  It does not prove the uniform
+cumulant large sieve `(PCE5)`.
+
+- `punctured-fivefold-cumulant-kernel.md`:
+  `BCB7055B76621812070D2A7853F30EBF2193585F2865E1C0103F8D66AECF1835`
+- `verify_punctured_fivefold_cumulant_kernel.py`:
+  `F44208B642D19B0C57F2895C95DD4BF139137B2B4FF4730624CE670EF8D1A85E`
+
+## 28 November continuation: fivefold reciprocal-sum normal form
+
+The new verifier passes 35,121 checks.  It directly expands the
+Kloosterman rows, their five-dimensional additive Fourier transforms, the
+zero and nonzero reciprocal-sum fibre counts, the all-`t` and nonzero-`t`
+row Gram matrices, the coefficient extension factorization and both
+collision budgets.
+
+The exact transform is
+
+`hat(Gamma_h)(xi)=q^(-1)+1_(S!=0)e_q(-h/S)`,
+`S=sum_j xi_j^(-1)`,
+
+on the dense frequency torus.  This proves the normal form and the one-way
+reduction `(PRF5)=>(OCF6)`.  It does not prove the punctured short-box
+large-sieve estimate `(PRF5)`; the unpunctured version is explicitly
+excluded because Wick coordinates dominate it.
+
+- `kloosterman-fivefold-reciprocal-sum-normal-form.md`:
+  `7C46C4A0AACA7922A7DE101B0D5F99777EBBAD8A670C6AC3595CCC6EAD40E29F`
+- `verify_kloosterman_fivefold_reciprocal_sum.py`:
+  `CAF7C1AE2CADE1A9B9DE3C4B94B8601F25063B0295D8D0E89AD22616EFD4620B`
+
 ## 28 November continuation: one--five connected flattening
 
 The new verifier passes 139 checks.  It certifies the one-leg versus

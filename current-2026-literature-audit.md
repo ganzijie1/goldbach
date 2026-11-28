@@ -1436,3 +1436,61 @@ independent interval variables gives no reduction between these families.
 Thus `(OFC5)` is a concrete multiplicative-dilation large-sieve target, not
 a corollary of the 2026 additive-shift or small-box theorems.  See
 `connected-sixfold-one-five-flattening.md`.
+
+An exact Fourier calculation sharpens that target.  For a raw one--five
+row `Gamma_h`, its five-axis transform vanishes when a frequency coordinate
+is zero and otherwise equals
+`q^(-1)+1_(S!=0)e_q(-h/S)`, `S=sum_j xi_j^(-1)`.  The complete rows are
+therefore controlled by the equicardinal reciprocal-sum fibres and have an
+explicit almost-diagonal Gram matrix.  What remains is the punctured
+short-box estimate `(PRF5)`, with all pairwise physical collision
+hyperplanes removed.  The puncture is mathematically necessary: without it
+the Wick entries dominate the target norm.
+
+Bourgain--Garaev's reciprocal-sum energy does not state `(PRF5)`.  Their
+short variables themselves lie in an interval before inversion.  Here the
+five reciprocal-frequency variables range over all of `F_q^*`; the
+physical interval becomes a product of dense Dirichlet kernels, followed
+by a diagonal puncture.  Thus the exact normal form explains the thematic
+similarity but also the remaining quantifier mismatch.  See
+`kloosterman-fivefold-reciprocal-sum-normal-form.md`.
+
+Three broader restriction/short-sum inputs were checked against the new
+normal form and do not close the gap:
+
+1. Fraser--Rakhmonov, *An improved L2 restriction theorem in finite fields*
+   (arXiv:2505.09293), derives global extension bounds from pointwise mass
+   and global `L^p` Fourier decay of a measure.  `(PRF5)` instead asks for
+   near-uniform `L^2` energy on one prescribed set of only `H^5=q^(1+o(1))`
+   points inside an ambient `q^5` space, with physical diagonals removed.
+   The stated global theorem contains no such local-box conclusion.
+2. Pierce--Xu, *Burgess bounds for short character sums evaluated at forms*
+   (arXiv:1907.03108), needs side exponent greater than
+   `1/2-1/(2(n+1))`, which is `5/12` in five variables.  Chu,
+   *Estimates for short character sums evaluated at homogeneous
+   polynomials* (arXiv:2501.12325), reaches `p^(1/4+kappa)` but concerns a
+   scalar multiplicative character of an admissible homogeneous
+   polynomial.  Both length thresholds exceed `p^(1/5)`, and neither
+   statement is a vector-valued reciprocal-fibre restriction theorem.
+3. Sawin--Shusterman, *Short sums of trace functions over function fields
+   and their applications* (arXiv:2512.24080), obtains very short trace-sum
+   cancellation over `F_q[u]` with fixed base field and growing polynomial
+   modulus.  Its asymptotic regime is not the growing prime field in
+   `(PRF5)`, and the theorem does not state a five-axis punctured-box
+   operator estimate.
+
+These are applicability boundaries, not negative theorems.  They leave
+open a tailored punctured reciprocal-fibre large sieve, an interval-specific
+decoupling estimate, or a coefficient-sensitive average row-correlation
+bound.
+
+Set-partition Mobius inversion gives a further constraint on any such
+theorem.  The punctured kernel is the full alternating Newton combination
+of seven short Kloosterman power sums, and also a positive square-free
+Veronese Gram kernel.  In finite diagnostics, each separated Newton channel
+is orders of magnitude above target while the combined kernel is at target
+scale.  Therefore existing scalar trace-function estimates cannot simply be
+applied to each partition and summed absolutely.  A relevant source theorem
+must preserve the ordered-distinct/cumulant combination, or control the
+positive Gram kernel directly.  See
+`punctured-fivefold-cumulant-kernel.md`.

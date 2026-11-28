@@ -99,6 +99,14 @@ when the two exposed labels differ.  Entrywise Deligne alone gives only
 `H^5q^(-5)` for every off-diagonal entry and loses that factor after the
 row sum.
 
+There is now a more structured sufficient target.  The exact five-axis
+additive Fourier transform of the raw row factors through
+`S(xi)=sum_j xi_j^(-1)`.  After restricting the five physical labels to be
+pairwise distinct, the resulting punctured reciprocal-fibre estimate
+`(PRF5)` implies `(OCF6)`.  The complementary collision columns number only
+`O(H^4)` per row and are already at the target Frobenius scale by fixed-tuple
+Deligne.  See `kloosterman-fivefold-reciprocal-sum-normal-form.md`.
+
 ## 5. Why the current FKMS theorem does not prove `(OFC5)`
 
 Fouvry--Kowalski--Michel--Sawin, arXiv:2511.09459v4,
@@ -136,5 +144,6 @@ uniformity or `(OFC5)`.
 `verify_connected_sixfold_one_five_flattening.py` checks the tensor
 flattening inequality, row-Gram identity, Schur implication, exponent
 ledger and the first four finite diagnostics.  `(OCF6)`, `(OFC5)`, K26 and
-the surviving Li--Liu hypothesis remain unproved.
-
+the surviving Li--Liu hypothesis remain unproved.  The independent
+reciprocal-sum verifier checks the exact Fourier normal form but does not
+prove `(PRF5)`.
