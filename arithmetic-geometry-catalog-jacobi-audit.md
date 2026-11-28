@@ -16,6 +16,18 @@ needed here:
 
 No item in the catalog, by itself, currently supplies all four.
 
+Revision 24 of the catalogue was reread after the later exact target
+`(PCE5)` became available. For that target the five-label collision
+subtraction has a sharper geometric home: if `j:Conf_5->(G_m)^5` is the
+complement of the ten pairwise diagonals, then `j_!` of the fivefold
+external Kloosterman-correlation sheaf has exactly the ordered-distinct
+trace. Its boundary triangle is the full partition-Mobius/Newton
+combination, so six operations preserve the cancellation without splitting
+seven large channels. The remaining interval cutoff is not a bounded-
+complexity algebraic sheaf; Fourier expansion creates a `q^5`-parameter
+family requiring a coefficient-sensitive short-support large sieve. See
+`arithmetic-geometry-configuration-space-pce5.md`.
+
 ## 2. The exact categorical object
 
 Let `X=widehat(F_q^*)` and, for nonprincipal `eta`, define the linearized

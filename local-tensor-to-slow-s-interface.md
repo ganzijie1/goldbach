@@ -131,6 +131,28 @@ form `(PCE5): ||A^*D_5A||<<H^5q^(-5+epsilon)`.  The full partition-Mobius
 combination in `D_5` must be retained; see
 `punctured-fivefold-cumulant-kernel.md`.
 
+The full six-axis Fourier support has a complementary exact description.
+Coordinate inversion sends the reciprocal hypersurface to the nonzero
+zero-sum tensor, and its full extension is locally unitary-equivalent to a
+GHZ tensor. The short local matrix obeys `M_IM_I^*=I-q^(-1)J`. Hence
+ordinary Strassen/OpenAI Euclidean prices solve the routing geometry but
+leave an exact `2log q` amplitude gap; the joint Wick mask is not a product
+of local restrictions. In the original reciprocal coordinates the graph
+phase is a degree-one cone with Hessian rank four. This identifies a
+punctured conic decoupling plus radial connected large sieve as a possible
+proof mechanism for `(PCE5)`, not as an additional proved arrow. See
+`reciprocal-hypersurface-ghz-network.md`,
+`openai-euclidean-reciprocal-ghz-price-audit.md` and
+`analytic-transcendence-frontier-pce5-audit.md`.
+
+Revision 24 of the arithmetic-geometry catalogue also gives a canonical
+way to preserve the puncture: `j_!` from `Conf_5` packages all collision
+strata into the full Mobius/Newton kernel. It does not add a new implication
+arrow, because the short interval becomes a dense additive-Fourier family.
+The missing coefficient-sensitive family estimate is denoted `(CSLS5)` and
+is exactly the configuration-space formulation of `(PCE5)`; see
+`arithmetic-geometry-configuration-space-pce5.md`.
+
 ## 4. Missing global gates
 
 The following items are still required before this route can reach

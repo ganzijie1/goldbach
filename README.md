@@ -1,5 +1,35 @@
 # Goldbach Tensor-Spectrum Research Package
 
+`reciprocal-hypersurface-ghz-network.md` gives the exact six-axis Fourier
+support of the local Kloosterman tensor. Coordinate inversion turns it into
+the nonzero-coordinate zero-sum tensor, whose full extension is locally
+unitary-equivalent to `q^2 GHZ_q`. The short-interval local map has exact
+Gram matrix `I-q^(-1)J`. `openai-euclidean-reciprocal-ghz-price-audit.md`
+then evaluates the official OpenAI price and every complete Schatten
+flattening: ordinary Strassen prices discard the scalar, while the norm-
+sensitive network leaves an exact `2 log q` gap before the connected
+target. The Wick mask is not a product of local restrictions, so the
+missing theorem remains `(PCE5)=(PRF5)=(RHG14)`.
+
+`analytic-transcendence-frontier-pce5-audit.md` screens the supplied 2026
+analytic/transcendence frontier catalogue against that exact theorem. It
+proves that the reciprocal graph phase is a smooth cone: its Hessian has
+generic rank four, with only the radial Euler direction flat. Therefore the
+credible restriction route is a punctured finite-field **conic** decoupling
+plus a radial connected large sieve. Trace functions and high-order Fourier
+analysis have conditional interfaces; the main transcendence theories
+produce algebraic-dependence statements of the wrong logical type.
+
+`arithmetic-geometry-configuration-space-pce5.md` rereads revision 24 of
+the supplied arithmetic-algebraic-geometry catalogue against `(PCE5)`. The
+ordered-distinct kernel is the Frobenius trace of one `j_!` object on
+`Conf_5`; its diagonal-boundary expansion is exactly the seven-term
+partition-Mobius polynomial. This preserves the crucial cancellation
+categorically. The interval cutoff then creates a `q^5`-member additive-
+Fourier family, so the remaining input is a coefficient-sensitive
+configuration-space short-support large sieve `(CSLS5)`, not another fixed-
+frequency Deligne estimate.
+
 `goal-completion-audit-2026-11-26.md` gives the requirement-by-requirement
 completion verdict: original R is contradicted under the assumed GRH;
 ordinary tensor spectra are scalar invariant; surviving slow S is reduced but

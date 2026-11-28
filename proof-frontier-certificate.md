@@ -5560,3 +5560,38 @@ between these seven terms.  Hence a termwise trace-function proof followed
 by triangle inequality is not viable.  The exact equivalent target
 `(PCE5)=(PRF5)` must be treated as a connected/cumulant kernel; see
 `punctured-fivefold-cumulant-kernel.md`.
+
+The complete reciprocal support is now classified exactly. The six-axis
+Fourier tensor is `q1_V-1_((F_q^*)^6)`, coordinate inversion sends `V` to
+the nonzero zero-sum support, and the full zero-sum tensor is locally
+unitary-equivalent to `q^2 GHZ_q`. The short physical maps have Gram matrix
+`I-q^(-1)J`. The official OpenAI Euclidean price is therefore exactly the
+shared-label price `W(S)log_2q`; its scalar invariance hides `q^2`, while
+every normalized complete flattening has top singular value one. The
+connected target needs `q^(-2+epsilon)`, so Euclidean/Schatten geometry
+alone leaves an exact `2log q` gap. The Wick deletion is joint across the
+six labels and is not an allowed product restriction.
+
+Screening the supplied analytic/transcendence frontier catalogue produces
+one new geometric classification. The reciprocal graph phase
+`phi(x)=-(sum_i x_i^(-1))^(-1)` is homogeneous of degree one and has
+Hessian rank four: it is a cone with one radial flat direction, not a
+nondegenerate paraboloid. A relevant restriction theorem must therefore be
+a punctured finite-field conic decoupling with a separate radial connected
+large sieve. Trace functions and high-order Fourier inverse theory may
+supply that large sieve; Ax--Schanuel, periods, E/G-functions, Mahler theory
+and MZV have no current quantitative interface to the operator inequality.
+The cone identities are proved and verified, but this tailored decoupling
+theorem remains open.
+
+Revision 24 of the arithmetic-algebraic-geometry catalogue sharpens the
+connected packaging. Let `j` be the open immersion of the ordered
+configuration space `Conf_5` into the fivefold physical space. The single
+object `j_!(F^external_tensor5)` has trace equal to the pairwise-distinct
+kernel, and its diagonal-boundary expansion is exactly the seven-term
+Mobius/Newton polynomial. This is a canonical way to keep the cancellations
+that termwise trace bounds destroy. After Fourier expansion of the interval
+cutoff, however, one must control a `q^5`-frequency family with its actual
+Dirichlet-kernel coefficients. The resulting configuration-space short-
+support large sieve `(CSLS5)` is another exact formulation of `(PCE5)`, not
+a proof of it.

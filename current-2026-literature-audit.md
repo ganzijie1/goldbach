@@ -1494,3 +1494,37 @@ applied to each partition and summed absolutely.  A relevant source theorem
 must preserve the ordered-distinct/cumulant combination, or control the
 positive Gram kernel directly.  See
 `punctured-fivefold-cumulant-kernel.md`.
+
+The supplied Feishu catalogue *Frontiers of Analytic and Transcendental
+Number Theory: Theory Map and Research Routes (2026)* was screened against
+this exact target rather than treated as a list of analogies. Restriction,
+decoupling, high-order Fourier analysis and l-adic trace-function large
+sieves have genuine interfaces. Delta/Voronoi/Kuznetsov and pretentious
+multiplicative-function methods belong mainly to the later embedding and
+assembly gates. The principal transcendence branches produce algebraic-
+dependence, period or special-value statements and do not imply a uniform
+finite-field operator saving.
+
+The screening also refines the restriction geometry. For
+`phi(x)=-(sum_i x_i^(-1))^(-1)`, one has
+`Hess(phi)=2S^(-2)diag(x_i^(-3))-2S^(-3)vv^T`, so its
+rank is four and its kernel is the radial vector `x`. The relevant surface
+is a smooth cone. Consequently nonzero-curvature restriction, global
+finite-field restriction, and Vinogradov mean-value machinery do not state
+the needed theorem. The new candidate is a punctured reciprocal-cone
+square-function estimate retaining the radial coefficient and the ordered-
+distinct observation mask, coupled to a connected trace-function large
+sieve. See `analytic-transcendence-frontier-pce5-audit.md`.
+
+Revision 24 of the supplied arithmetic-algebraic-geometry catalogue adds a
+useful categorical refinement. The physical puncture is the trace of
+`j_!` on the relative configuration space `Conf_5`, and the collision
+Mobius coefficients are its diagonal-boundary expansion. Etale cohomology,
+derived fiber products and six operations therefore preserve the full
+cumulant before any absolute value. They still bound only each fixed
+additive-frequency twist. Fourier expansion of the short interval produces
+`q^5` twists with dense Dirichlet-kernel coefficients, so a family large
+sieve retaining coefficient `ell^2` geometry remains necessary. Perfectoid,
+prismatic, patching, Chabauty, Arakelov and anabelian tools in the catalogue
+do not provide that estimate. See
+`arithmetic-geometry-configuration-space-pce5.md`.

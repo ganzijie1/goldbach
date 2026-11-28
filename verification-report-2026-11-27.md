@@ -4091,3 +4091,28 @@ hashes after the update are:
   `82DA56BE8BFFED78A8658CB49F8A7088FBB52857B5C6E81E6E5EA2E7C7A25D2D`
 - `current-2026-literature-audit.md`:
   `917614DB4D2FB9075B4924AA93FC1F49B7BCE9D0F27B26268D1C15138B5CA67B`
+
+## 28 November continuation: GHZ price and reciprocal-cone geometry
+
+Three new verifiers passed:
+
+- `verify_reciprocal_hypersurface_ghz_network.py`: 189,842 checks of the
+  complete six-axis Fourier support, reciprocal-to-zero-sum permutation,
+  GHZ decomposition, local Gram spectrum and Kloosterman recovery;
+- `verify_openai_euclidean_reciprocal_ghz_price.py`: 214 checks of every
+  complete flattening singular-value ledger, Schatten price, local
+  contraction and the exact `2log q` endpoint gap;
+- `verify_reciprocal_cone_geometry.py`: 258,486 checks of homogeneity,
+  surface membership, scale-invariant normals, radial Hessian kernel and
+  generic rank four.
+
+These programs verify exact identities and applicability boundaries. They
+do not prove the punctured connected estimate
+`(PCE5)=(PRF5)=(RHG14)`, K26 or slow Hypothesis S.
+
+The revision-24 arithmetic-geometry follow-up added
+`verify_configuration_space_cumulant.py`. Its 29,020 checks certify the
+configuration-space indicator, all partition-lattice Mobius coefficients
+and the weighted ordered-distinct/Newton identity. This verifies the
+categorical packaging `(AGC3)--(AGC5)`, not the open family large sieve
+`(CSLS5)=(PCE5)`.
