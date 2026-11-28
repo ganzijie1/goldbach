@@ -30,6 +30,15 @@ Fourier family, so the remaining input is a coefficient-sensitive
 configuration-space short-support large sieve `(CSLS5)`, not another fixed-
 frequency Deligne estimate.
 
+`projective-reciprocal-cone-incidence.md` eliminates the cone's radial
+variable exactly. Projectivized reciprocal coordinates satisfy
+`sum y_i=0`, and the Fourier value at a physical tuple `x` is
+`qN_x-n_5`, where `N_x` counts points also satisfying
+`sum x_i/y_i=0`. Thus the connected tensor is a centered point-count family
+of generically three-dimensional projective-torus fibres. The remaining
+arithmetic-geometry tasks are an exact discriminant/monodromy analysis and
+a coefficient-sensitive interval-box large sieve for that family.
+
 `goal-completion-audit-2026-11-26.md` gives the requirement-by-requirement
 completion verdict: original R is contradicted under the assumed GRH;
 ordinary tensor spectra are scalar invariant; surviving slow S is reduced but

@@ -1528,3 +1528,13 @@ sieve retaining coefficient `ell^2` geometry remains necessary. Perfectoid,
 prismatic, patching, Chabauty, Arakelov and anabelian tools in the catalogue
 do not provide that estimate. See
 `arithmetic-geometry-configuration-space-pce5.md`.
+
+Projectivizing the reciprocal cone supplies an additional exact bridge to
+that catalogue. Dilation orbits are the projective-torus hyperplane
+`sum_i y_i=0`, and radial character summation turns the surface Fourier
+value into `qN_x-n_5`, with `N_x` the point count on the additional fibre
+`sum_i x_i/y_i=0`. This is a concrete family to which etale pushforward,
+monodromy and discriminant stratification apply. Published fixed-fibre
+weight bounds still do not yield the coefficient-sensitive operator norm on
+one prescribed `q^(1/5)` configuration-space box. See
+`projective-reciprocal-cone-incidence.md`.

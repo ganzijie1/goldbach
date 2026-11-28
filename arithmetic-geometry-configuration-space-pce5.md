@@ -126,3 +126,9 @@ route is now:
 Neither input in `(AGC9)` is currently proved.  K26 and slow Hypothesis S
 therefore remain unproved.
 
+The cone's radial sum can also be evaluated exactly before applying this
+configuration-space projector. Projective reciprocal coordinates satisfy
+`sum_i y_i=0`, and the surface Fourier transform at `x` is `qN_x-n_5`,
+where `N_x` counts the additional equation `sum_i x_i/y_i=0`. This realizes
+the trace family as a generically three-dimensional projective-torus point-
+count problem. See `projective-reciprocal-cone-incidence.md`.

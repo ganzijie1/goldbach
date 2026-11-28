@@ -4116,3 +4116,9 @@ configuration-space indicator, all partition-lattice Mobius coefficients
 and the weighted ordered-distinct/Newton identity. This verifies the
 categorical packaging `(AGC3)--(AGC5)`, not the open family large sieve
 `(CSLS5)=(PCE5)`.
+
+`verify_projective_reciprocal_cone_incidence.py` then passed 29,564 checks.
+It verifies the projective orbit count, the reciprocal-cone parametrization,
+the exact phase-residue distribution and the identity
+`sum_(xi in V)e_q(x dot xi)=qN_x-n_5`. The resulting point-count family is
+exact; its interval-box operator large sieve is not proved.

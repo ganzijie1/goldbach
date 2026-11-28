@@ -5595,3 +5595,14 @@ cutoff, however, one must control a `q^5`-frequency family with its actual
 Dirichlet-kernel coefficients. The resulting configuration-space short-
 support large sieve `(CSLS5)` is another exact formulation of `(PCE5)`, not
 a proof of it.
+
+The radial direction of the reciprocal cone has now been eliminated
+exactly. Projective inversion identifies its dilation orbits with
+`P={sum_i y_i=0}` in the projective torus, of cardinality
+`n_5=((q-1)^5+1)/q`. For every physical tuple `x`, the complete surface
+Fourier sum is `qN_x-n_5`, where `N_x` counts the second equation
+`sum_i x_i/y_i=0`. Hence the local tensor is a normalized centered point-
+count family of generically three-dimensional fibres. Arithmetic geometry
+can now target its discriminant, generic monodromy and constant summands
+directly. The uniform `q^(1/5)` interval-box operator large sieve for those
+errors remains precisely the unproved analytic step.

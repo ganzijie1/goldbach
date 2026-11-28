@@ -153,6 +153,12 @@ The missing coefficient-sensitive family estimate is denoted `(CSLS5)` and
 is exactly the configuration-space formulation of `(PCE5)`; see
 `arithmetic-geometry-configuration-space-pce5.md`.
 
+The radial cone sum also has the exact projective-incidence form
+`qN_x-n_5`, with fibres `sum y_i=0`, `sum x_i/y_i=0`. This is an equivalent
+entrywise description of the same local tensor and introduces no new proved
+arrow. Its missing family large sieve is still `(PCE5)`; see
+`projective-reciprocal-cone-incidence.md`.
+
 ## 4. Missing global gates
 
 The following items are still required before this route can reach
