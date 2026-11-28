@@ -3746,13 +3746,30 @@ the `y=1/2` slice, gives the local strip `alpha+beta>=1`,
 translations.  Zero modes, composite assembly, the highly unbalanced cone
 and the remaining four-cycle faces are still open.
 
+`unbalanced-product-register-bettin-chandee.md` improves that historical
+fixed-lift frontier by grouping the forced lift `j` and Poisson frequency `k`
+into `a=jk` before applying the same uniform theorem.  The normalized product
+coefficient has only polylogarithmic `l2` energy.  The grouped relative
+exponents are
+`E_1^prod=(6x-13y+3)/20` and `E_2^prod=x/2-5y/8`.
+Combining the old and grouped applications gives the piecewise cone
+`gamma<(4S-3)/22` up to `S=25/26`,
+`gamma<(7S-6)/19` up to `S=27/22`, and `gamma<S/9` thereafter through the
+checkerboard range.  On `y=1/2` this extends the local strip to
+`alpha+2beta<13/12`; the first extreme boundary now reaches `beta<1/12`
+with saving `q^(-1/40+3beta/10+epsilon)`.  The 110,426-check verifier confirms
+the product-fiber norm, both exponent identities and every cone crossing.
+Zero modes, composite layers, linked global assembly and the still more
+unbalanced cone remain open.
+
 `large-numerator-fixed-factor-source-audit.md` checks whether the 2026
 Wright I fixed-denominator-factor theorem, Wright II subdyadic theorem, or
 Dong--Robles--Zeindler small-numerator theorem extends that strip.  After
 reciprocity, Wright I formally sees the amplifier as a fixed denominator
 factor, but a nonseparable Archimedean phase remains.  Even granting its
 separation for free, the five exact relative exponents give only
-`beta<1/42` on the first extreme boundary, strictly inside `beta<1/18`.
+`beta<1/42` on the first extreme boundary, inside both the old `1/18` and new
+`1/12` frontiers.
 Dong--Robles--Zeindler would have to treat the actual numerator
 `Delta k` of scale `X^2`, outside both its `X^(1/10)` and
 `X^(1/4-eta)` ranges.  Wright II has no native subdyadic support here, and

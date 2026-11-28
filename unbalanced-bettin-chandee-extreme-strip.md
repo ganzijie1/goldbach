@@ -126,7 +126,14 @@ checkerboard proof still has to:
 Thus `(UBC-C)` enlarges the proved local checkerboard region but does not
 prove `(AD2R)` or the Li--Liu slow spectral hypothesis.
 
-Primary source:
+Subsequent improvement: on the smooth top lift-frequency block, grouping the
+forced lift `j` with the Poisson frequency `k` before applying the same theorem
+improves the first exponent. The combined local frontier reaches
+`alpha+2beta<13/12` on `y=1/2` and `beta<1/12` on the first extreme boundary.
+See `unbalanced-product-register-bettin-chandee.md`. The zero-mode, composite
+and global face-assembly limitations above remain unchanged.
+
+Historical primary source for the fixed-lift calculation:
 
 - Bettin--Chandee, *Trilinear forms with Kloosterman fractions*, Theorem 1,
   https://arxiv.org/abs/1502.00769

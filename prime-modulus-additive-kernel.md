@@ -200,14 +200,18 @@ modulus. Neither theorem proves (6.2): the full Mobius frequency vectors do not
 automatically satisfy the needed interval or Fourier-concentration hypotheses,
 and arbitrary aligned coefficients saturate the underlying norm.
 
-The existing Bettin--Chandee audit already closes the local unit/gcd-one cone
+The lift-frequency product-register refinement now combines two legal
+Bettin--Chandee applications. With `S=x+y` and `gamma=|x-y|`, the local
+unit/gcd-one cone is
 
-`S=x+y>3/4`, `|x-y|<(4S-3)/22`,
+`gamma<(4S-3)/22` for `3/4<S<=25/26`,
 
-and on the `y=1/2` slice it reaches `alpha+2beta<19/18`. The remaining local
-frontier is the sufficiently unbalanced cone, plus the global zero/one-Type-I
-faces and exact main-term assembly. A generic critical-block estimate would
-repeat work already done and would not address that frontier.
+`gamma<(7S-6)/19` for `25/26<=S<=27/22`, and
+
+`gamma<S/9` for `27/22<=S<=19/15`. On `y=1/2` this reaches
+`alpha+2beta<13/12`, including `beta<1/12` on the first extreme boundary.
+The remaining frontier is the more unbalanced cone, plus the global
+zero/one-Type-I faces and exact main-term assembly.
 
 Lau proves a power-saving asymptotic, with saving independent of `k`, for the
 smoothed shifted convolution `d_k(n)d(n+h)` when

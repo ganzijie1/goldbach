@@ -133,16 +133,17 @@ The three source-level comparisons rule out a false enlargement:
    maximal actual numerator has scale `X_D^2`;
 3. Wright II needs native subdyadic support, which the present block lacks.
 
-The best published local maximal-shift range audited here therefore remains
-the Bettin--Chandee cone
+These three newer source theorems do not improve the fixed-lift cone. A later
+reorganization does: `unbalanced-product-register-bettin-chandee.md` exploits
+the forced progression `Delta=jq` by grouping `j` with the Poisson frequency
+`k` before applying the original uniform Bettin--Chandee theorem. It reaches
+`beta<1/12` on the first extreme boundary. That improvement does not alter the
+negative applicability conclusions for Wright I, Wright II, or
+Dong--Robles--Zeindler above.
 
-`|x-y|<[4(x+y)-3]/22`,                                `(LFA-C)`
-
-including `beta<1/18` on the first extreme boundary.  The remaining target
-is still a full-conductor, unit-frequency estimate that exploits the forced
-progression `Delta=jq` or obtains joint cancellation in `(j,k)` beyond the
-absolute large-numerator bounds.  The Li--Liu slow spectral hypothesis is
-not proved.
+The remaining target is still a full-conductor, unit-frequency estimate on
+the more unbalanced cone, together with zero modes and global face assembly.
+The Li--Liu slow spectral hypothesis is not proved.
 
 Primary sources:
 
