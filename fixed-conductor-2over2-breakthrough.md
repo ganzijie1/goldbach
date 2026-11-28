@@ -133,7 +133,7 @@ the numerator configurations used after parity inversion:
 This avoids the three-lines loss used to manufacture these disks from arbitrary
 critical-line numerator data.
 
-## 5. Recommended proof engine: Mobius--Estermann continuation
+## 5. Candidate engine and its exact obstruction
 
 Define the additive reciprocal kernel
 
@@ -151,24 +151,25 @@ for rational `r/q`. This representation provides two analytic operations:
    reciprocal Dirichlet `L`-functions, whose zero-free half-plane is supplied by
    GRH.
 
-The proposed new tool is a completed two-variable Mobius--Estermann kernel built
-from (5.1), with correction factors at primes dividing `q`, that closes under both
-operations. The required program is:
+An exact calculation now rules out analytic continuation of (5.1) as a
+standalone proof engine. For prime `q` and nonzero `r`, its centered part is
 
-1. construct the completion and prove its two functional equations first for
-   prime `q`;
-2. identify all polar hyperplanes; their residues must reproduce exactly the
-   diagonal and swapped ratios terms;
-3. use the generated functional-equation group to continue to
-   `Re w=1/2`, `Re(w-z)=1/2+eta` without a loss proportional to `eta`;
-4. prove polynomial vertical bounds on `|Im w|<=100 log(2q)`;
-5. apply additive Parseval in `r mod q` and subtract the polar residues to obtain
-   (4.2);
-6. insert the primitive-character projector and then extend from prime powers to
-   general composite conductors.
+`1/(q-1) sum_(chi != chi_0) tau(bar chi)chi(r)`
 
-This is the fixed-conductor counterpart of Cech's multiple-Dirichlet-series
-strategy. Cech proves a `1/1` ratios formula for a conductor-averaged quadratic
+`                         * L(w,chi)/L(w-z,chi)`.               `(5.3)`
+
+Bilinear additive Parseval inverts (5.3) and returns the original `2/2` ratios
+sum exactly. Thus a functional equation for (5.1), followed only by Parseval,
+is a circular change of basis and supplies no new power saving.
+
+The kernel remains useful only after the diagonal and swapped polar modes are
+projected out and a genuinely new bilinear estimate is applied to the
+off-polar residue operator. The exact identity, proof, finite verifier, and
+revised one-gap conductor-lowering program are in
+`prime-modulus-additive-kernel.md`.
+
+Cech's multiple-Dirichlet-series strategy remains a useful comparison: it
+proves a `1/1` ratios formula for a conductor-averaged quadratic
 family by meromorphic continuation of a triple Dirichlet series. The new
 difficulty is the exact conductor projector; it cannot be recovered from a
 signed conductor average by positivity.

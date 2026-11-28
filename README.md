@@ -2,6 +2,9 @@
 
 `fixed-conductor-2over2-breakthrough.md` records the non-spectral fixed-conductor research program.
 
+`prime-modulus-additive-kernel.md` proves the exact prime-modulus Fourier identity,
+rules out a circular continuation argument, and states the restricted-angle target.
+
 `grh-ratios-goldbach-route.md` records the independent route requested after
 dropping the Li--Liu spectral hypotheses. Dirichlet GRH alone leaves an
 `X^(1/2+epsilon)` exceptional set, but GRH plus the Gou--Wang--Xu
