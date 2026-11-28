@@ -175,15 +175,17 @@ or avoid the `L=1` endpoint using additional product structure.
 
 ## 5. Most focused next theorem
 
-For parameter regions not already covered by the preliminary GL(1) large
-sieve, a source-guided target is to keep the four `a`-variables and the
-`z Delta1=Delta2` incidence inside a second spectral large sieve, using
+The preliminary GL(1) large sieve supplies only the flat `qH` Ratios
+baseline, so a source-guided stronger target is to keep the four
+`a`-variables and the `z Delta1=Delta2` incidence inside a second spectral
+large sieve, using
 `nu_a`'s rectangular product origin, and gain `A^(7/128+delta)` in `K4`.
 This asks for much less than the `A^(1/2)` potential budget identified in
 Pascadi's footnote, but it requires a new incidence- and large-prime-support
-preserving large sieve.  On the product-register top block, however,
-`unbalanced-product-register-gl1-large-sieve.md` now bypasses this
-spectral target entirely.
+preserving large sieve.  Any such local gain must also survive the full
+Ratios normalization and supply part or all of the missing second factor
+`Hq^omega` identified in
+`unbalanced-product-register-gl1-large-sieve.md`.
 
 The alternative large-prime input is a sparse Hecke-weighted version
 of Pascadi's level-dependent exceptional large sieve which simultaneously:

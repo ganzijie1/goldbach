@@ -102,6 +102,15 @@ here `a` ranges to
 
 This is a small but fixed power of `X` at the present frontier.
 
+The hybrid short-arithmetic-progression theorem of Klurman--Mangerel--
+Teravainen can be applied after fixing one factor `j`: the physical window
+is `H^2` and the progression modulus is `j asymp H`.  Its conclusion has
+only logarithmic decay and controls a short-sum variance, not the four-point
+correlation mean square `(PSC-MS)`.  The 2026 every-interval higher-order
+uniformity threshold `H^2>=X^(3/5+epsilon)` requires `rho>=5/7`, disjoint
+from the sufficient collision range `rho<2/3`.  See
+`product-shift-short-ap-literature-audit.md`.
+
 ## 5. Scope
 
 `(PSC-MS)` would control the exact congruence collision in the canonical

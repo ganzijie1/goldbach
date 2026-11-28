@@ -136,7 +136,7 @@ checking, and in any case concerns exact inversion/residue transfer rather
 than the large-`B` operator norm.  No community-site item is used here as a
 replacement for Pascadi's analytic theorem.
 
-## 6. Preliminary-lemma bypass
+## 6. Preliminary-lemma baseline
 
 The no-go above concerns the composition of absolute Mellin separation with
 Pascadi's automorphic Theorem 4.7. It does not apply to the preliminary
@@ -145,7 +145,10 @@ that lemma gives relative exponent `-min(x-1/2,y)` on the unit block.
 The exact split `d=(n,vartheta)` gives
 `-min(x-1/2,y/2)` after summing divisor layers. Thus the local
 nonzero-frequency product block bypasses the large-`B` spectral
-composition altogether; see
+composition as a coefficient-normalized operator estimate.  This is not a
+Ratios-scale bypass: in the symmetric block the raw estimate is
+`K<<X^(1-2eta+epsilon)`, and restoring `q/P` gives `qH` at `eta=0`.
+It still misses the second factor `Hq^omega`; see
 `unbalanced-product-register-gl1-large-sieve.md`.
 
 ## 7. Sources and scope

@@ -93,6 +93,13 @@ solve the required problem. The failure is structural: any truncation at
 `q^theta` with `theta` bounded independently of `eta` has a tail saving
 proportional to `eta`.
 
+There is an even sharper conductor dichotomy. If the linked quotient is
+truncated below `q`, character orthogonality has no wraparound, but then
+`theta<1` and the tail saving is strictly smaller than `eta`. A fixed
+`omega` independent of arbitrarily small fixed `eta` is impossible in this
+architecture. On `eta=c/log q`, a polynomial cutoff gives only a constant
+tail reduction. See `subconductor-linked-euler-barrier.md`.
+
 ## 4. The bridge theorem to attack
 
 Let `W_1,W_2` be fixed smooth dyadic weights and define the Mobius-weighted

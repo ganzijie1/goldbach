@@ -22,6 +22,20 @@ def grouped_bc_exponent(x: Fraction, y: Fraction) -> Fraction:
     return max((6 * x - 13 * y + 3) / 20, x / 2 - 5 * y / 8)
 
 
+def symmetric_raw_exponent(rho: Fraction, eta: Fraction) -> Fraction:
+    """Exponent of the weighted raw fraction sum K_GL1."""
+    return rho * (1 - 2 * eta)
+
+
+def symmetric_restored_exponent(rho: Fraction, eta: Fraction) -> Fraction:
+    """Restore q/P with P=q^(1/2)."""
+    return Fraction(1, 2) + symmetric_raw_exponent(rho, eta)
+
+
+def symmetric_post_contour_exponent(rho: Fraction, eta: Fraction) -> Fraction:
+    return symmetric_restored_exponent(rho, eta) + 2 * eta
+
+
 def product_fiber_energy(length: int) -> tuple[Fraction, int]:
     counts = [0] * (4 * length * length + 1)
     for j in range(length, 2 * length):
@@ -62,6 +76,32 @@ def check_natural_slice() -> int:
         if gamma >= Fraction(1, 12):
             assert gl1_relative_exponent(x, y) < 0
         checks += 3
+    return checks
+
+
+def check_full_ratios_normalization() -> int:
+    checks = 0
+    for rho_num in range(501, 1000):
+        rho = Fraction(rho_num, 1000)
+        local_gain = Fraction(1, 2) - rho
+        assert local_gain == -(rho - Fraction(1, 2))
+        for eta_num in range(0, 26):
+            eta = Fraction(eta_num, 1000)
+            raw = symmetric_raw_exponent(rho, eta)
+            restored = symmetric_restored_exponent(rho, eta)
+            post_contour = symmetric_post_contour_exponent(rho, eta)
+
+            assert raw == rho - 2 * rho * eta
+            assert restored - 1 == rho - Fraction(1, 2) - 2 * rho * eta
+            assert post_contour - 1 == (
+                rho - Fraction(1, 2) + 2 * eta * (1 - rho)
+            )
+            assert post_contour > 1
+
+            # At eta=0 the flat baseline is qH and misses another H.
+            if eta == 0:
+                assert restored - 1 == rho - Fraction(1, 2)
+            checks += 5
     return checks
 
 
@@ -130,8 +170,9 @@ def main() -> None:
     checks += check_natural_slice()
     checks += check_prime_unit_cutoff()
     checks += check_product_energy()
-    print(f"Unbalanced product-register GL(1): {checks:,} checks passed")
-    print("This verifies the local exponent ledger, not the full 2/2 ratios formula.")
+    checks += check_full_ratios_normalization()
+    print(f"Unbalanced product-register GL(1) baseline: {checks:,} checks passed")
+    print("The complete Ratios normalization remains above the family scale.")
 
 
 if __name__ == "__main__":

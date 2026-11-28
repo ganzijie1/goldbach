@@ -3767,14 +3767,53 @@ grouped block is already controlled before Pascadi's automorphic machinery.
 Lemma 3.1 with `C=1` gives the relative amplitude exponent
 `E_GL1=-min(x-1/2,y)` for `M=q^x,N=q^y,A=q^(2x-1)`.  Splitting exactly
 by `d=(v,vartheta)` removes the unit condition and gives the uniform
-relative exponent `-min(x-1/2,y/2)` after the divisor sum.  Hence every
-fixed ray with `x>1/2`, `y>0` has a power saving.  On
+coefficient-normalized Cauchy-relative exponent `-min(x-1/2,y/2)` after
+the divisor sum.  Hence every fixed ray with `x>1/2`, `y>0` has a local
+operator improvement.  On
 `y=1/2,x=1/2+gamma` the unit block saves `q^(-gamma+epsilon)` and the
-full multiplier-gcd descent saves `q^(-min(gamma,1/4)+epsilon)`, so the
-local nonzero-frequency frontier no longer stops at `gamma=1/12`.  No
-large-multiplier Mellin cost occurs.  The verifier checks both exact
-exponents, product-fiber norm and the prime-unit cutoff.  Primitive-conductor
-assembly, other gcd layers, zero modes and the full Ratios formula remain open.
+full multiplier-gcd descent saves `q^(-min(gamma,1/4)+epsilon)` relative
+to that local scale.  For the symmetric Ratios block, however, the raw
+bound is only `K<<X^(1-2eta+epsilon)`; restoring character orthogonality
+and the critical-line weights gives `qP^(-1)K`, which equals `qH` at
+`eta=0`.  Thus the GL(1) estimate removes one flat large-sieve factor but
+still misses a second `H` and a fixed `q^omega`.  The verifier checks the
+local exponents, the complete Ratios normalization, product-fiber norm and
+the prime-unit cutoff.  No fixed-conductor Ratios power saving is obtained.
+
+`mobius-linked-second-h-target.md` isolates the corrected next theorem at
+the central line.  The arbitrary-coefficient baseline is `K<<X`; the raw
+Ratios target is `K_cen<<Pq^(-omega)`, so the missing gain is exactly
+`Hq^omega`.  It records two structure-sensitive interfaces without
+claiming either: a signed linked-coefficient wraparound covariance and a
+growing product-shift Chowla mean square.  The latter would beat `P` for
+`rho<2/3`, but controls only the character-diagonal collision sector.
+The 101,297-check verifier audits these normalizations and thresholds.
+
+`fixed-derivative-linked-zero-audit.md` tests whether the fixed derivative
+itself avoids the second-`H` problem.  At the locked Mellin frequency
+`z=0`, the `k`th derivative of the linked coefficient vanishes for
+`omega(n)>k`; the mixed derivative is `(L'/L)^2` with coefficient
+`Lambda*Lambda`.  On the actual Voronoi Mellin contour, however, the
+prefactor `[L(s+z)/L(s-z)]^2` is generically dense.  The sparse point
+`z=0` has zero contour mass, so fixed differentiation alone is not a
+Ratios proof.  The finite vanishing/support audit passes 4,058 checks.
+
+`product-shift-short-ap-literature-audit.md` rewrites one product-shift
+factor as a short arithmetic progression.  The correct physical window is
+`H^2`, with modulus `H`.  The GRH hybrid theorem of Klurman--Mangerel--
+Teravainen then applies formally but gives only logarithmic short-sum
+variance, not the four-point mean square `(MSH-MS)`.  The newest
+every-interval higher-uniformity length requires `rho>=5/7`, while the
+collision mean square is sufficient only for `rho<2/3`; the 1,499-check
+verifier confirms the ranges are disjoint.
+
+`subconductor-linked-euler-barrier.md` closes another tempting shortcut.
+A linked polynomial shorter than `q` has exact diagonal orthogonality, but
+its GRH Perron tail saves only `q^(-theta eta)` with `theta<1`. It therefore
+cannot produce one fixed `omega>0` uniformly for arbitrarily small fixed
+`eta`; at `eta=c/log q` it gives no power at all. The 14,950-check exponent
+audit shows that a proof must estimate the wraparound regime or replace the
+ordinary truncation/continuation mechanism.
 
 `large-b-mellin-pascadi-barrier.md` tests whether exact phase retention plus
 Pascadi's spectral theorem can continue beyond the historical `1/12` endpoint.  For
@@ -3790,10 +3829,11 @@ both rational thresholds.  The supplied Our Proof site was also audited:
 its 35% is an editorial milestone score, while its accepted finite
 reciprocal-Fourier formalization does not supply the missing large-`B`
 analytic estimate.
-This remains a correct no-go for that spectral composition, but the
-preliminary GL(1) estimate above now bypasses the composition on the local
-nonzero-frequency product-register block, including its multiplier-gcd
-descent.
+This remains a correct no-go for that spectral composition.  Stopping at
+the preliminary GL(1) estimate avoids the spectral losses as a local bound,
+including multiplier-gcd descent, but after full Ratios normalization it is
+only the flat `qH` baseline and therefore does not bypass the Ratios-scale
+obstruction.
 
 
 `pascadi-large-prime-exceptional-spectrum-threshold.md` isolates the unique
