@@ -3777,6 +3777,22 @@ its 35% is an editorial milestone score, while its accepted finite
 reciprocal-Fourier formalization does not supply the missing large-`B`
 analytic estimate.
 
+`pascadi-large-prime-exceptional-spectrum-threshold.md` isolates the unique
+exceptional-spectrum obstruction inside that composition.  On the natural
+product slice its exact margin is
+`1/8-theta/2-(5/8+3theta)gamma`: keeping the multiplier treatment fixed
+requires only `theta_eff<7/72`, while keeping Kim--Sarnak `theta=7/64`
+requires replacing the mixed squared-branch factor `p^(1/8)` by
+`p^(89/768-delta)`, a gain of `p^(7/768+delta)`.  Source-level checks show
+that Assing--Blomer--Li pointwise Hecke extraction, fixed-prime Sato--Tate,
+and merely extending Pascadi's auxiliary `L^6` range do not supply this
+gain.  The remaining target is a large-prime Hecke-weighted exceptional
+large sieve that retains the rectangular product coefficient.  The exact
+threshold and all sixteen theorem branches are machine-checked.
+The source-guided alternative is smaller still: retain the four coefficient
+variables through a second large sieve and save only `A^(7/128+delta)` in
+the blocking branch; Pascadi's proof notes a potential `A^(1/2)` budget.
+
 `large-numerator-fixed-factor-source-audit.md` checks whether the 2026
 Wright I fixed-denominator-factor theorem, Wright II subdyadic theorem, or
 Dong--Robles--Zeindler small-numerator theorem extends that strip.  After
