@@ -3762,6 +3762,21 @@ the product-fiber norm, both exponent identities and every cone crossing.
 Zero modes, composite layers, linked global assembly and the still more
 unbalanced cone remain open.
 
+`large-b-mellin-pascadi-barrier.md` tests whether exact phase retention plus
+Pascadi's spectral theorem can continue beyond that `1/12` endpoint.  For
+the product register the phase parameter is exactly
+`B=|vartheta|A/(MN)=q^gamma`.  Ordinary Mellin separation has sharp
+one-dimensional stationary-phase cost `B^(1/2)` in amplitude.  After this
+cost, all sixteen Theorem 4.7 terms are power-saving on the natural slice
+only for `gamma<9/122`, which is strictly inside the Bettin--Chandee range.
+The same ledger isolates a concrete replacement target: a vector-valued or
+semiclassical phase treatment costing `B^sigma` with `sigma<57/128` crosses
+`gamma=1/12`.  The 16,242-check verifier audits the unequal-length exponents and
+both rational thresholds.  The supplied Our Proof site was also audited:
+its 35% is an editorial milestone score, while its accepted finite
+reciprocal-Fourier formalization does not supply the missing large-`B`
+analytic estimate.
+
 `large-numerator-fixed-factor-source-audit.md` checks whether the 2026
 Wright I fixed-denominator-factor theorem, Wright II subdyadic theorem, or
 Dong--Robles--Zeindler small-numerator theorem extends that strip.  After
