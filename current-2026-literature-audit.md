@@ -1538,3 +1538,24 @@ monodromy and discriminant stratification apply. Published fixed-fibre
 weight bounds still do not yield the coefficient-sensitive operator norm on
 one prescribed `q^(1/5)` configuration-space box. See
 `projective-reciprocal-cone-incidence.md`.
+
+The geometric discriminant of that family has also been computed. It is a
+degree-16 signed-square-root norm and intersects the fully distinct physical
+sector. This does not obstruct the restriction program: combinatorial
+Schwartz--Zippel bounds the singular short-box set by `16H^5`, while the
+standard uniform non-Wick Katz--Deligne correlation bound is
+`q^(-5/2+epsilon)` entrywise. The singular submatrix is consequently at the
+exact `(PRF5)` Frobenius scale and may be removed. Existing literature is
+still missing the coefficient-sensitive family large sieve on the smooth
+complement; see `projective-incidence-discriminant.md`.
+
+The 2024--2025 sharp finite-field cone extension papers were then checked
+against this smooth-complement problem. They concern global `L^2->L^4`
+extension and extremizers for four-dimensional quadratic cones. Even
+granting an analogous theorem for the six-dimensional reciprocal cone,
+Holder localization to a box of density `alpha=q^-4` loses
+`alpha^-1/2=q^2` in squared energy. More generally fixed `p` loses
+`q^(8/p)`. The actual fixed-tuple endpoint reduces this to the known
+`q^(1/5)` squared-energy deficit but does not remove it. Hence no cited
+global restriction theorem states the required box-local family estimate;
+see `finite-field-cone-restriction-localization-audit.md`.

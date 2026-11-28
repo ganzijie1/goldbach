@@ -4122,3 +4122,15 @@ It verifies the projective orbit count, the reciprocal-cone parametrization,
 the exact phase-residue distribution and the identity
 `sum_(xi in V)e_q(x dot xi)=qN_x-n_5`. The resulting point-count family is
 exact; its interval-box operator large sieve is not proved.
+
+`verify_projective_incidence_discriminant.py` passed 8,651 checks. It
+certifies the signed-root norm, sign invariance, degree-16 homogeneity,
+Jacobian singularity criterion, a fully distinct singular example over
+`F_13`, and the singular-submatrix exponent ledger. Together with the
+standard fixed-tuple Katz--Deligne theorem this proves that the entire
+discriminant stratum is bounded at the `(PRF5)` Frobenius target scale.
+
+`verify_finite_field_cone_localization.py` passed 25 exact exponent checks.
+It certifies the box density `q^-4`, the `q^(8/p)` Holder loss for every
+fixed global `L^2->L^p` theorem, the `q^2` loss at `p=4`, and the exact
+`q^(1/10)` operator deficit at the Katz--Deligne/Cauchy endpoint.

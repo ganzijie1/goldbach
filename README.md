@@ -39,6 +39,24 @@ of generically three-dimensional projective-torus fibres. The remaining
 arithmetic-geometry tasks are an exact discriminant/monodromy analysis and
 a coefficient-sensitive interval-box large sieve for that family.
 
+`projective-incidence-discriminant.md` computes the exact geometric
+discriminant. On square-root coordinates it is the product of the 32 signed
+linear forms and descends to a degree-16 polynomial in the physical labels.
+It is not removed by the distinct-label puncture, but this causes no new
+gap: Schwartz--Zippel gives at most `16H^5` singular short-box tuples, and
+the uniform connected Katz--Deligne bound makes their Frobenius norm exactly
+`O(H^(5/2)q^(-5/2+epsilon))`. Hence the singular stratum is proved harmless
+and the open family large sieve may be restricted to the smooth complement.
+
+`finite-field-cone-restriction-localization-audit.md` checks the latest
+global finite-field cone restriction route quantitatively. A fixed global
+`L^2 -> L^p` theorem localized by Holder to the prescribed box loses
+`q^(8/p)` in squared energy; the sharp quadratic-cone `p=4` results lose
+`q^2`. The actual Katz--Deligne endpoint improves this to the familiar
+`H=q^(1/5)` squared-energy loss, or `q^(1/10)` in operator norm. Therefore
+the missing theorem must retain the physical box and coefficient subspace;
+global cone extension followed by Holder cannot prove `(PCE5)`.
+
 `goal-completion-audit-2026-11-26.md` gives the requirement-by-requirement
 completion verdict: original R is contradicted under the assumed GRH;
 ordinary tensor spectra are scalar invariant; surviving slow S is reduced but

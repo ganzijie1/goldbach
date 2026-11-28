@@ -5606,3 +5606,25 @@ count family of generically three-dimensional fibres. Arithmetic geometry
 can now target its discriminant, generic monodromy and constant summands
 directly. The uniform `q^(1/5)` interval-box operator large sieve for those
 errors remains precisely the unproved analytic step.
+
+The projective-family discriminant is now closed as a separate gate. The
+Jacobian is singular exactly when `x_i=cy_i^2` with `sum_i y_i=0`; eliminating
+the square roots gives a monic degree-16 polynomial equal to the product of
+32 signed linear forms on the multiquadratic cover. The discriminant is not
+the Wick/collision divisor: `x=(1,4,9,3,12,10)` over `F_13` is fully
+distinct and singular. But there are at most `16H^5` such short-box tuples,
+and every one is a non-Wick fixed tuple with connected value
+`O(q^(-5/2+epsilon))`. Their whole one--five submatrix therefore has
+Frobenius norm `O(H^(5/2)q^(-5/2+epsilon))`, exactly the target scale. The
+remaining `(CSLS5)` theorem is needed only on the smooth complement.
+
+The global finite-field cone restriction route is now quantitatively
+excluded. The five-dimensional observation box has density
+`alpha=H^5/q^5=q^-4`. Any fixed global `L^2->L^p` estimate followed by
+Holder loses `alpha^(-2/p)=q^(8/p)` in squared energy; in particular the
+sharp `L^2->L^4` quadratic-cone theorems lose `q^2`. Interpolating complete
+orthogonality with the actual fixed-tuple `L^infinity` estimate terminates
+at `H^6q^-5=q^-19/5`, still one factor `H` above target. Thus the known
+`q^(1/10)` operator gap is exactly the deterministic localization gap. A
+successful cone theorem must keep the interval box, radial coefficient
+class and configuration-space mask inside the estimate.

@@ -80,9 +80,16 @@ This formulation suggests two arithmetic-geometric tasks:
 2. prove a coefficient-sensitive large sieve for the resulting family on
    a box of side `q^(1/5)`, preserving the configuration-space projector.
 
-Fixed-fibre Deligne bounds address only the first moment of this program and
-stop at the known `q^(1/10)` deficit after column counting.  The new point-
-count formula is an exact interface, not a proof of `(PCE5)`.
+The discriminant of this family is now explicit. It is the degree-16 norm
+of the signed square-root hyperplane and is not contained in the physical
+collision divisor. Nevertheless its short-box submatrix is already at the
+`(PRF5)` target scale by Schwartz--Zippel and the uniform fixed-tuple
+Katz--Deligne bound. The open large sieve may therefore be posed only on
+the smooth complement; see `projective-incidence-discriminant.md`.
+
+Fixed-fibre Deligne bounds on the remaining smooth box still stop at the
+known `q^(1/10)` deficit after column counting. The new point-count formula
+and singular-stratum removal are exact interfaces, not a proof of `(PCE5)`.
 
 ## 4. Verification and status
 
@@ -90,4 +97,3 @@ count formula is an exact interface, not a proof of `(PCE5)`.
 exact phase-residue counts, including the projective normalization and all
 dilation orbits.  `(PCE5)=(PRF5)=(RHG14)`, K26 and slow Hypothesis S remain
 unproved.
-

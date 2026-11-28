@@ -159,6 +159,20 @@ entrywise description of the same local tensor and introduces no new proved
 arrow. Its missing family large sieve is still `(PCE5)`; see
 `projective-reciprocal-cone-incidence.md`.
 
+The degree-16 discriminant of this point-count family is not contained in
+the collision locus, but its contribution is proved harmless. It has at
+most `16H^5` points in the six-dimensional short box, and fixed-tuple
+Deligne bounds each connected entry by `q^(-5/2+epsilon)`. Hence its
+one--five submatrix has Frobenius norm at the exact `(PRF5)` scale. The open
+local theorem can be restricted to the smooth complement; see
+`projective-incidence-discriminant.md`.
+
+A global finite-field cone restriction estimate does not add a proved
+arrow. The prescribed five-dimensional box has density `q^-4`, so Holder
+localization of a fixed `L^2->L^p` theorem loses `q^(8/p)` in squared
+energy. The needed `(CSLS5)` estimate must be box-local and coefficient-
+sensitive; see `finite-field-cone-restriction-localization-audit.md`.
+
 ## 4. Missing global gates
 
 The following items are still required before this route can reach
